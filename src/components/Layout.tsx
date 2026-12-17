@@ -11,23 +11,23 @@ export default function Layout() {
           navItems={[
             {
               name: "Services",
-              href: "#services"
+              href: "/#services"
             },
             {
               name: "Work",
-              href: "#gallery"
+              href: "/#gallery"
             },
             {
               name: "Pricing",
-              href: "#pricing"
+              href: "/#pricing"
             },
             {
               name: "Process",
-              href: "#process"
+              href: "/#process"
             },
             {
               name: "Contact",
-              href: "#contact"
+              href: "/#contact"
             }
           ]}
           contact={{
@@ -45,19 +45,35 @@ export default function Layout() {
           links={[
             {
               text: "Services",
-              href: "#services"
+              href: "/#services"
             },
             {
               text: "Pricing",
-              href: "#pricing"
+              href: "/#pricing"
             },
             {
               text: "Process",
-              href: "#process"
+              href: "/#process"
             },
             {
               text: "Contact",
-              href: "#contact"
+              href: "/#contact"
+            },
+            {
+              text: "Terms of Service",
+              href: "/terms"
+            },
+            {
+              text: "Privacy Policy",
+              href: "/privacy"
+            },
+            {
+              text: "Refund Policy",
+              href: "/refund"
+            },
+            {
+              text: "Cancellation Policy",
+              href: "/cancellation"
             }
           ]}
           tagline="High-performance web design and managed hosting for growing small businesses."
