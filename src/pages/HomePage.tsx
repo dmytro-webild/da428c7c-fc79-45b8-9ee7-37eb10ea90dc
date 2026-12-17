@@ -129,6 +129,7 @@ export default function HomePage() {
           tag="Transparent Pricing"
           title="Simple Plans for Results"
           description="Clear upfront investment and low monthly management built to help your business grow online."
+          note="All website projects require a one-time payment of $850 and a mandatory recurring management subscription of $90/month starting from the second month."
           items={[
             {
               title: "Website Build",
@@ -160,7 +161,7 @@ export default function HomePage() {
             },
             {
               title: "Management",
-              description: "Complete hosting, security updates, and technical support.",
+              description: "Mandatory monthly subscription for hosting, security updates, and technical support.",
               price: "$90",
               period: "USD / Month",
               specs: [
@@ -174,7 +175,7 @@ export default function HomePage() {
                 },
                 {
                   label: "Payment",
-                  value: "Starts from month two"
+                  value: "Mandatory from month two"
                 },
                 {
                   label: "Support",

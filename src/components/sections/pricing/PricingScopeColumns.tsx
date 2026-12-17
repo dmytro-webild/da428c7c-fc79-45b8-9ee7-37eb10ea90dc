@@ -22,6 +22,7 @@ type PricingScopeColumnsProps = {
   title?: string;
   description?: string;
   items?: Plan[];
+  note?: string;
   ariaLabel?: string;
   className?: string;
 };
@@ -45,6 +46,7 @@ const PricingScopeColumns = ({
       button: { text: "Discuss your project", href: "#contact" },
     },
   ],
+  note,
   ariaLabel,
   className,
 }: PricingScopeColumnsProps) => {
@@ -149,6 +151,18 @@ const PricingScopeColumns = ({
             </motion.li>
           ))}
         </ul>
+
+        {note && (
+          <motion.p
+            initial={reduce ? false : { opacity: 0, y: "1rem" }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: kit.base, ease: kit.ease, delay: 0.2 }}
+            className="mt-[clamp(1.5rem,2.5vw,2.5rem)] text-balance text-[length:var(--text-body)] leading-[1.5] text-muted-foreground"
+          >
+            {note}
+          </motion.p>
+        )}
       </div>
     </section>
   );
